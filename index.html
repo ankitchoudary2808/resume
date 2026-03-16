@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ankit Choudhary — Developer & Engineer</title>
+  <meta name="description" content="Developer & Engineer portfolio of Ankit Choudhary. ServiceNow Developer at EY GDS with expertise in Python, IoT, and embedded systems." />
+  <meta name="theme-color" content="#0a0a0a" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- WebGL Canvas Background -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Noise Overlay -->
+  <div class="noise-overlay"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">
+      <a href="#hero">AC</a>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about" class="nav-link" data-section="about"><span class="nav-dot">●</span> About</a></li>
+      <li><a href="#experience" class="nav-link" data-section="experience"><span class="nav-dot">●</span> Experience</a></li>
+      <li><a href="#projects" class="nav-link" data-section="projects"><span class="nav-dot">●</span> Projects</a></li>
+      <li><a href="#skills" class="nav-link" data-section="skills"><span class="nav-dot">●</span> Skills</a></li>
+      <li><a href="#contact" class="nav-link" data-section="contact"><span class="nav-dot">●</span> Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul class="mobile-menu-links">
+      <li><a href="#about" class="mobile-link"><span class="nav-dot">●</span> About</a></li>
+      <li><a href="#experience" class="mobile-link"><span class="nav-dot">●</span> Experience</a></li>
+      <li><a href="#projects" class="mobile-link"><span class="nav-dot">●</span> Projects</a></li>
+      <li><a href="#skills" class="mobile-link"><span class="nav-dot">●</span> Skills</a></li>
+      <li><a href="#contact" class="mobile-link"><span class="nav-dot">●</span> Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ═══════════ HERO SECTION ═══════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-name-wrapper">
+        <h1 class="hero-name">
+          <span class="hero-line" data-line="1">
+            <span class="hero-text">ANKIT</span>
+          </span>
+          <span class="hero-line" data-line="2">
+            <span class="hero-text">CHOUDHARY</span>
+          </span>
+        </h1>
+      </div>
+      <div class="hero-subtitle-wrapper">
+        <p class="hero-subtitle">Developer & Engineer</p>
+      </div>
+      <div class="hero-scroll">
+        <span class="scroll-text">Scroll</span>
+        <span class="scroll-line"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ ABOUT SECTION ═══════════ -->
+  <section class="section about" id="about">
+    <div class="section-container">
+      <div class="section-label">
+        <span class="label-number">01</span>
+        <span class="label-text">About</span>
+      </div>
+      <div class="about-content">
+        <div class="about-text-block">
+          <p class="about-line reveal-text">A tech-driven</p>
+          <p class="about-line reveal-text">professional with a</p>
+          <p class="about-line reveal-text">strong foundation in</p>
+          <p class="about-line reveal-text"><span class="highlight">SQL</span> and <span class="highlight">Python</span>,</p>
+          <p class="about-line reveal-text">with hands-on experience in</p>
+          <p class="about-line reveal-text"><span class="highlight">ServiceNow</span> development</p>
+          <p class="about-line reveal-text">and automation.</p>
+        </div>
+        <div class="about-details">
+          <div class="about-detail-item">
+            <span class="detail-label">Location</span>
+            <span class="detail-value">Bengaluru, India</span>
+          </div>
+          <div class="about-detail-item">
+            <span class="detail-label">Education</span>
+            <span class="detail-value">B.E. in Electronics &<br/>Communication Engineering</span>
+          </div>
+          <div class="about-detail-item">
+            <span class="detail-label">University</span>
+            <span class="detail-value">Dayananda Sagar Academy<br/>of Technology & Management</span>
+          </div>
+          <div class="about-detail-item">
+            <span class="detail-label">Languages</span>
+            <span class="detail-value">English, Hindi</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ EXPERIENCE SECTION ═══════════ -->
+  <section class="section experience" id="experience">
+    <div class="section-container">
+      <div class="section-label">
+        <span class="label-number">02</span>
+        <span class="label-text">Experience</span>
+      </div>
+      <div class="experience-list">
+        <!-- EY GDS -->
+        <article class="exp-card" data-index="01">
+          <div class="exp-card-header">
+            <div class="exp-meta">
+              <span class="exp-date">Oct 2025 — Present</span>
+              <span class="exp-type">Full-time</span>
+            </div>
+            <h3 class="exp-title">Technology Consultant — ServiceNow Developer</h3>
+            <p class="exp-company">Ernst & Young — Global Delivery Services (EY GDS) <span class="exp-location">Bengaluru, IN</span></p>
+          </div>
+          <ul class="exp-details">
+            <li>Developed and optimised server-side scripts and automation logic using JavaScript and integrating REST APIs for enterprise-scale workflows.</li>
+            <li>Worked with structured data (tables, queries, access controls) to ensure performance, security, and data integrity across applications.</li>
+            <li>Designed and implemented ServiceNow workflows, Flow Designer automations, and Glide APIs.</li>
+          </ul>
+        </article>
+
+        <!-- Power Grid -->
+        <article class="exp-card" data-index="02">
+          <div class="exp-card-header">
+            <div class="exp-meta">
+              <span class="exp-date">Feb 2025 — May 2025</span>
+              <span class="exp-type">Internship</span>
+            </div>
+            <h3 class="exp-title">Telecom Intern</h3>
+            <p class="exp-company">Power Grid Corporation of India Ltd. <span class="exp-location">Patna, IN</span></p>
+          </div>
+          <ul class="exp-details">
+            <li>Worked on the Optical Ground Wire (OPGW) communication system for secure and reliable data transmission.</li>
+            <li>Collaborated with engineers to document network setups, fault reports, and maintenance logs.</li>
+            <li>Assisted in deploying and maintaining high-speed communication systems.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ PROJECTS SECTION ═══════════ -->
+  <section class="section projects" id="projects">
+    <div class="section-container">
+      <div class="section-label">
+        <span class="label-number">03</span>
+        <span class="label-text">Projects</span>
+      </div>
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card" data-project="01">
+          <div class="project-card-inner">
+            <div class="project-index">01</div>
+            <div class="project-info">
+              <h3 class="project-name">ResQRoute</h3>
+              <p class="project-tagline">Smart Traffic Management & Traffic Priority System</p>
+              <p class="project-date">Nov 2024 — Jan 2025</p>
+            </div>
+            <div class="project-description">
+              <p>Designed a logic-driven traffic control system using Python, OpenCV, YOLOv5, and Arduino to optimise signal timing and prioritise emergency vehicles. Implemented real-time traffic density monitoring and dynamic signal adjustments.</p>
+            </div>
+            <div class="project-tech">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">OpenCV</span>
+              <span class="tech-tag">YOLOv5</span>
+              <span class="tech-tag">Arduino</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card" data-project="02">
+          <div class="project-card-inner">
+            <div class="project-index">02</div>
+            <div class="project-info">
+              <h3 class="project-name">CleanFlow</h3>
+              <p class="project-tagline">Aqua Revitalisation Project</p>
+              <p class="project-date">May 2024 — Aug 2024</p>
+            </div>
+            <div class="project-description">
+              <p>Focused on addressing rural water management challenges in India, using Arduino and ultrasonic sensors, ensuring efficient purification and sustainable distribution of clean water.</p>
+            </div>
+            <div class="project-tech">
+              <span class="tech-tag">Arduino</span>
+              <span class="tech-tag">IoT</span>
+              <span class="tech-tag">Sensors</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card" data-project="03">
+          <div class="project-card-inner">
+            <div class="project-index">03</div>
+            <div class="project-info">
+              <h3 class="project-name">Precision Robotic Limb</h3>
+              <p class="project-tagline">Arduino-Powered Robotic Arm</p>
+              <p class="project-date">Feb 2023 — Jun 2023</p>
+            </div>
+            <div class="project-description">
+              <p>Worked on a robotic arm controlled by human movements via accelerometer data, utilising ATmega32 platforms with PC-based signal processing. Designed for handling objects in hazardous or hard-to-reach locations.</p>
+            </div>
+            <div class="project-tech">
+              <span class="tech-tag">Arduino</span>
+              <span class="tech-tag">ATmega32</span>
+              <span class="tech-tag">DSP</span>
+              <span class="tech-tag">C++</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SKILLS SECTION ═══════════ -->
+  <section class="section skills" id="skills">
+    <div class="section-container">
+      <div class="section-label">
+        <span class="label-number">04</span>
+        <span class="label-text">Skills</span>
+      </div>
+      <div class="skills-content">
+        <div class="skills-group">
+          <h4 class="skills-group-title">Languages & Frameworks</h4>
+          <div class="skills-list">
+            <span class="skill-item">Python</span>
+            <span class="skill-item">SQL</span>
+            <span class="skill-item">JavaScript</span>
+            <span class="skill-item">HTML & CSS</span>
+            <span class="skill-item">ServiceNow</span>
+          </div>
+        </div>
+        <div class="skills-group">
+          <h4 class="skills-group-title">Hardware & IoT</h4>
+          <div class="skills-list">
+            <span class="skill-item">Arduino</span>
+            <span class="skill-item">Raspberry Pi</span>
+            <span class="skill-item">Internet of Things</span>
+            <span class="skill-item">Analog Circuit Design</span>
+          </div>
+        </div>
+        <div class="skills-group">
+          <h4 class="skills-group-title">Specializations</h4>
+          <div class="skills-list">
+            <span class="skill-item">Digital Signal Processing</span>
+            <span class="skill-item">REST APIs</span>
+            <span class="skill-item">Flow Designer</span>
+            <span class="skill-item">Glide APIs</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ CONTACT SECTION ═══════════ -->
+  <section class="section contact" id="contact">
+    <div class="section-container">
+      <div class="section-label">
+        <span class="label-number">05</span>
+        <span class="label-text">Contact</span>
+      </div>
+      <div class="contact-content">
+        <div class="contact-heading">
+          <h2 class="contact-title">
+            <span class="contact-line reveal-text">Let's build</span>
+            <span class="contact-line reveal-text">something great</span>
+            <span class="contact-line reveal-text">together.</span>
+          </h2>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:choudhary.ankit2808@gmail.com" class="contact-link" id="contact-email">
+            <span class="contact-link-label">Email</span>
+            <span class="contact-link-value">choudhary.ankit2808@gmail.com <span class="arrow">↗</span></span>
+          </a>
+          <a href="tel:+919113782658" class="contact-link" id="contact-phone">
+            <span class="contact-link-label">Phone</span>
+            <span class="contact-link-value">+91 9113782658 <span class="arrow">↗</span></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-copy">© 2025 Ankit Choudhary</span>
+      <span class="footer-note">Designed & Built with care</span>
+    </div>
+  </footer>
+
+  <!-- Scripts (CDN) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
